@@ -38,7 +38,7 @@ exports.notifyWhenOrderReady = onDocumentUpdated('orders/{orderId}', async (even
     token: fcmToken,
     notification: {
       title: 'Your order is ready 🍽️',
-      body: `Token #${after.token || event.params.orderId.slice(0, 6)} is ready for pickup.`,
+      body: `Token #${after.token || event.params.orderId.slice(0, 6)} is ready. Please collect it from the counter.`,
     },
     data: {
       orderId: event.params.orderId,
